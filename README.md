@@ -1,3 +1,10 @@
 # Flow | Канализация
 
-Установщики для Windows публикуются в [GitHub Releases](https://github.com/TUTUPRVZ/flow-sewer-releases/releases).
+Приложение для построения схем и гидравлической проверки наружных самотечных сетей К1.
+
+## Установка для Windows x64
+
+1. Откройте [выпуск 0.1.0](https://github.com/TUTUPRVZ/flow-sewer-releases/releases/tag/v0.1.0) и скачайте `FlowSewerSetup-0.1.0.exe` из раздела **Assets**.
+2. Запустите установщик. Программа появится в меню «Пуск». Для файлов `.flowsew` её можно выбрать через «Открыть с помощью».
+
+Установщик без цифровой подписи. Версия 0.1.0 устанавливается напрямую. Новые версии публикуются в [GitHub Releases](https://github.com/TUTUPRVZ/flow-sewer-releases/releases).
