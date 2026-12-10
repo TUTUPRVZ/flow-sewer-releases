@@ -1,11 +1,12 @@
 {
-  "channel": "stable",
   "product_id": "flow-sewer",
   "release_channel": "stable",
-  "version": "0.1.0",
-  "url": "https://github.com/TUTUPRVZ/flow-sewer-releases/releases/download/v0.1.0/FlowSewerSetup-0.1.0.exe",
-  "sha256": "ffad9c678dc233e8fa29605b092a4ddf3972b147e164510f368813e5c27ce9e6",
-  "notes_url": "https://github.com/TUTUPRVZ/flow-sewer-releases/releases/tag/v0.1.0",
+  "version": "0.1.1",
+  "url": "https://github.com/TUTUPRVZ/flow-sewer-releases/releases/download/v0.1.1/FlowSewerSetup-0.1.1.exe",
+  "sha256": "16a46cbb1a23453e46e56d342450c0246ed8ca3d23dc30dc6adca56aa707789c",
+  "size_bytes": 50405946,
+  "notes_url": "https://github.com/TUTUPRVZ/flow-sewer-releases/releases/tag/v0.1.1",
   "mandatory": false,
-  "published_at": "2026-12-07"
+  "published_at": "2026-12-10",
+  "channel": "stable"
 }
